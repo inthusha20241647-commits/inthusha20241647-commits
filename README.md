@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About Me
 
-<img align="right" width="280" src="https://raw.githubusercontent.com/tarunjana/tarunjana/main/coding-girl.gif" alt="Female Developer Coding" />
+<img align="right" width="280" src="https://media.giphy.com/media/13HgwGsXF0aiGY/giphy.gif" alt="Girl Coding GIF" />
 
 👋 Hi! I’m a 3rd-year Computer Science undergraduate at **IIT** (affiliated with the **University of Westminster**), focused on building scalable **MERN applications** and **AI-powered systems**—open to **Software Engineering internships**.
 
