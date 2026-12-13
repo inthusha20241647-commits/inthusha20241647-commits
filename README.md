@@ -5,8 +5,8 @@
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=inthusha2024164&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
-  <!-- Replace YOUR_LINKEDIN_USERNAME below with your actual LinkedIn handle -->
-  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+  
+  <a href="https://www.linkedin.com/in/inthuravi/" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
 </p>
