@@ -15,7 +15,7 @@
 
 ### 👨‍💻 About Me
 
-<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding GIF" />
+<img align="right" width="280" src="https://raw.githubusercontent.com/tarunjana/tarunjana/main/coding-girl.gif" alt="Female Developer Coding" />
 
 👋 Hi! I’m a 3rd-year Computer Science undergraduate at **IIT** (affiliated with the **University of Westminster**), focused on building scalable **MERN applications** and **AI-powered systems**—open to **Software Engineering internships**.
 
@@ -50,6 +50,6 @@
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=inthusha20241647-commits&theme=dark&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
 
 ---
-[![](https://komarev.com/ghpvc/?username=inthusha20241647-commits&icon=0&color=0)](https://visitcount.itsvg.in)
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
