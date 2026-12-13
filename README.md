@@ -1,10 +1,42 @@
-# 💫 About Me:
-👋 Hi! I’m a 3rd-year Computer Science undergraduate at IIT (affiliated with the University of Westminster), focused on building scalable MERN applications and AI-powered systems—open to Software Engineering internships.
-<br>
+<!-- Animated Typing Header -->
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=38BDF8&center=true&vCenter=true&width=750&lines=Hi+%F0%9F%91%8B%2C+I'm+Inthusha!+CS+Undergrad+%40+IIT+(UoW);Full-Stack+Web+Developer+(MERN)+%26+Software+Engineer;Building+AI-Powered+Systems+(RAG+%7C+LLMs+%7C+MCP);Intentional+Engineer+%E2%80%94+Not+a+Vibe+Coder+%E2%9A%A1" alt="Typing SVG" />
+</div>
 
-💻 I’m not a "vibe coder" who blindly ships AI output, nor an ancient dev who ignores modern tools. I’m the engineer in between—using AI as a power tool to accelerate my workflow while relying on deep software fundamentals to architect, debug, and deliberately ship every single line of code.<br><br>🔭 I’m currently working on: Sharpening my full-stack engineering fundamentals, building production-ready REST APIs, and preparing for Software Engineering internships.<br><br>👯 I’m looking to collaborate on: Real-world MERN stack web applications, RAG/LLM-powered AI tools, workflow automations (n8n), and impactful open-source projects.<br>
-<br>
-🤝 I’m looking for help with: Scaling backend architectures, production CI/CD pipelines, and real-world industry best practices from experienced engineers.<br><br>🌱 I’m currently learning: Machine Learning, Deep Learning, and advanced AI agent workflows (MCP & RAG).<br><br>💬 Ask me about: MERN Stack, Java (OOP), Python, REST APIs, PostgreSQL / MySQL, JWT authentication, automated testing (Jest/Vitest), and Prompt Engineering.<br><br>⚡ Fun fact: I actually read the documentation before asking AI—and I review every generated line like a strict senior dev before hitting git commit.
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=inthusha2024164&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
+  <!-- Replace YOUR_LINKEDIN_USERNAME below with your actual LinkedIn handle -->
+  <a href="https://www.linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+</p>
+
+---
+
+### 👨‍💻 About Me
+
+<img align="right" width="280" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" alt="Coding GIF" />
+
+👋 Hi! I’m a 3rd-year Computer Science undergraduate at **IIT** (affiliated with the **University of Westminster**), focused on building scalable **MERN applications** and **AI-powered systems**—open to **Software Engineering internships**.
+
+💻 I’m not a *"vibe coder"* who blindly ships AI output, nor an ancient dev who ignores modern tools. I’m the engineer in between—using AI as a power tool to accelerate my workflow while relying on deep software fundamentals to architect, debug, and deliberately ship every single line of code.
+
+
+- 🔭 **I’m currently working on:** Sharpening my full-stack engineering fundamentals, building production-ready REST APIs, and preparing for **Software Engineering internships**.
+
+- 👯 **I’m looking to collaborate on:** Real-world **MERN stack web applications**, **RAG/LLM-powered AI tools**, workflow automations (**n8n**), and impactful open-source projects.
+
+- 🤝 **I’m looking for help with:** Scaling backend architectures, production **CI/CD** pipelines, and real-world industry best practices from experienced engineers.
+
+- 🌱 **I’m currently learning:** **Machine Learning**, **Deep Learning**, and advanced AI agent workflows (**MCP** & **RAG**).
+
+- 💬 **Ask me about:** **MERN Stack**, **Java (OOP)**, **Python**, **REST APIs**, **PostgreSQL / MySQL**, **JWT authentication**, **automated testing (Jest/Vitest)**, and **Prompt Engineering**.
+
+- ⚡ **Fun fact:** I actually read the documentation *before* asking AI—and I review every generated line like a strict senior dev before hitting `git commit`.
+
+<br clear="right"/>
+
+---
 
 
 ## 🌐 Socials:
