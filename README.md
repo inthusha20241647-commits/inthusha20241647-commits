@@ -17,9 +17,12 @@
 
 <img align="right" width="280" src="https://media0.giphy.com/media/v1.Y2lkPTc5MGI3NjExZjI3MXFkdm94bWRrOWIzeW5xMXV2d3B2cDFhbWhuZmx6Mm5idXQ2aCZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/5NE2L7vdWZ9V39Sjq8/giphy.gif" alt="Coding GIF" />
 
-👋 Hi! I’m a 3rd-year CS undergraduate at **IIT** (affiliated with the **University of Westminster**), focused on building scalable **MERN applications** and **AI-powered systems**—open to **Software Engineering internships**.
+👋 Hi! I’m a 3rd-year CS undergraduate at **IIT** 
+(affiliated with the **University of Westminster**), focused on building scalable **MERN applications** & **AI-powered systems**
+—open to **Software Engineering internships**.
 
-💻 I’m not a *"vibe coder"* who blindly ships AI output, nor an ancient dev who ignores modern tools. I’m the engineer in between—using AI as a power tool to accelerate my workflow while relying on deep software fundamentals to architect, debug, and deliberately ship every single line of code.
+💻 I’m not a *"vibe coder"* who blindly ships AI output, nor an ancient dev who ignores modern tools. 
+I’m the engineer in between—using AI as a power tool to accelerate my workflow while relying on deep software fundamentals to architect, debug, and deliberately ship every single line of code.
 
 - 🔭 **I’m currently working on:** Sharpening my full-stack engineering fundamentals, building production-ready REST APIs, and preparing for **Software Engineering internships**.
 
